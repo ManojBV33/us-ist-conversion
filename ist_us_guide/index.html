@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IST to US Timezone Map</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://d3js.org/topojson.v3.min.js"></script>
+</head>
+
+<body>
+    <h1>IST to US Timezone Visualizer</h1>
+    <div class="container">
+        <div class="map-container">
+            <div id="tooltip" class="tooltip"></div>
+            <svg id="us-map"></svg>
+        </div>
+
+        <div class="info-panel">
+            <div class="clock-card">
+                <h3>🇮🇳 India (IST)</h3>
+                <div id="ist-clock" class="clock-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card" style="background: #f3e5f5;">
+                <label style="cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                    <input type="checkbox" id="dst-toggle">
+                    <span>🇺🇸 DST Active (Summer)</span>
+                </label>
+            </div>
+
+            <div id="selected-state">
+                <h3>Hover over the map</h3>
+                <p>Select a region to see the time difference.</p>
+            </div>
+
+            <div class="state-list-container">
+                <h3>States by Timezone</h3>
+                <details open>
+                    <summary style="color:#1565c0">Eastern Time (EST)</summary>
+                    <ul>
+                        <li>Connecticut</li>
+                        <li>Delaware</li>
+                        <li>Florida</li>
+                        <li>Georgia</li>
+                        <li>Indiana</li>
+                        <li>Kentucky</li>
+                        <li>Maine</li>
+                        <li>Maryland</li>
+                        <li>Massachusetts</li>
+                        <li>Michigan</li>
+                        <li>New Hampshire</li>
+                        <li>New Jersey</li>
+                        <li>New York</li>
+                        <li>North Carolina</li>
+                        <li>Ohio</li>
+                        <li>Pennsylvania</li>
+                        <li>Rhode Island</li>
+                        <li>South Carolina</li>
+                        <li>Tennessee</li>
+                        <li>Vermont</li>
+                        <li>Virginia</li>
+                        <li>West Virginia</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary style="color:#2e7d32">Central Time (CST)</summary>
+                    <ul>
+                        <li>Alabama</li>
+                        <li>Arkansas</li>
+                        <li>Illinois</li>
+                        <li>Iowa</li>
+                        <li>Kansas</li>
+                        <li>Louisiana</li>
+                        <li>Minnesota</li>
+                        <li>Mississippi</li>
+                        <li>Missouri</li>
+                        <li>Nebraska</li>
+                        <li>North Dakota</li>
+                        <li>Oklahoma</li>
+                        <li>South Dakota</li>
+                        <li>Texas</li>
+                        <li>Wisconsin</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary style="color:#f9a825">Mountain Time (MST)</summary>
+                    <ul>
+                        <li>Arizona</li>
+                        <li>Colorado</li>
+                        <li>Idaho</li>
+                        <li>Montana</li>
+                        <li>New Mexico</li>
+                        <li>Utah</li>
+                        <li>Wyoming</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary style="color:#ef6c00">Pacific Time (PST)</summary>
+                    <ul>
+                        <li>California</li>
+                        <li>Nevada</li>
+                        <li>Oregon</li>
+                        <li>Washington</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+    </div>
+
+    <script src="map.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
